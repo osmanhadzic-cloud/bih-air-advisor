@@ -5,8 +5,8 @@ Each step has its own branch and pull request, and leaves the app working.
 
 | Step | Work | Done when | Target | Status |
 |---|---|---|---|---|
-| **1** | Constitution and skeleton | Backend, React and PostgreSQL run locally; health answers | 27 Dec | Done |
-| **2** | Database schema | Migrations create all tables; seed data; tests | 28 Dec | In review |
+| **1** | Constitution and skeleton | Backend, Angular and PostgreSQL run locally; health answers | 27 Dec | In progress |
+| **2** | Database schema | Migrations create all tables; seed data; tests | 28 Dec | Planned |
 | **3a** | Authentication API | Register, log in, log out; hashed passwords; protected endpoint | 29 Dec | Planned |
 | **3b** | Authentication pages | Register and login pages; protected pages redirect to login | 29 Dec | Planned |
 | **4a** | Cities and measurements API | List cities; read latest and past measurements | 30 Dec | Planned |
